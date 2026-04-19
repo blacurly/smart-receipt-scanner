@@ -151,36 +151,6 @@ claude_parser.py  →  Claude AI structured extraction
 Structured JSON  →  UI cards · Export · CLI output
 ```
 
----
-
-## 📋 Requirements
-
-```
-opencv-python>=4.9
-pytesseract>=0.3.10
-Pillow>=10.0
-numpy>=1.26
-anthropic>=0.25
-streamlit>=1.35
-```
-
----
-
-## 🔧 Troubleshooting
-
-**`TesseractNotFoundError`**
-Tesseract is not on your PATH. Either install it (see above) or set the path manually in `ocr.py`:
-```python
-pytesseract.pytesseract.tesseract_cmd = r"/usr/local/bin/tesseract"
-```
-
-**`missing ScriptRunContext` warnings**
-This appears when Streamlit code is run with `python` instead of `streamlit run`. Always use:
-```bash
-streamlit run ui.py   # ✅ correct
-python ui.py          # ❌ triggers warnings
-```
-
 **Low OCR accuracy on a receipt**
 - Try **Claude Vision mode** for best results
 - Make sure the receipt image is well-lit and not blurry
