@@ -1,0 +1,45 @@
+{
+  "store_name": "SR oR a ik a af ok a a ik ok a ok ok ok ook",
+  "date": "01-02-2023",
+  "items": [
+    {
+      "description": "1m TShirt €",
+      "quantity": null,
+      "unit_price": null,
+      "total": 25.5
+    },
+    {
+      "description": "1K Watch",
+      "quantity": null,
+      "unit_price": null,
+      "total": 199.0
+    },
+    {
+      "description": "«Cap",
+      "quantity": null,
+      "unit_price": null,
+      "total": 649.0
+    },
+    {
+      "description": "1 Shorts",
+      "quantity": null,
+      "unit_price": null,
+      "total": 50.0
+    },
+    {
+      "description": "1 Pants",
+      "quantity": null,
+      "unit_price": null,
+      "total": 832.99
+    },
+    {
+      "description": "Socks €",
+      "quantity": 1.0,
+      "unit_price": 6.5,
+      "total": 6.5
+    }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 363.99
+}
