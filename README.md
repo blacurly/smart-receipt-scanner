@@ -185,9 +185,3 @@ python ui.py          # ❌ triggers warnings
 - Try **Claude Vision mode** for best results
 - Make sure the receipt image is well-lit and not blurry
 - Run with `--save-debug` to inspect the preprocessed image
-
----
-
-## 📄 License
-
-MIT
